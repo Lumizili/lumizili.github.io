@@ -79,7 +79,7 @@ export const mockData = {
             {
               "id": "lumizili-4k-ste-ar",
               "name": "دليل الاستخدام لسلسلة Lumizili 4K-STE",
-              "url": "/pdfs/Lumizili_4K-STE_ASS.pdf",
+              "url": "/pdfs/Lumizili_4K-STE_AS.pdf",
               "description": "العربية",
               "icon": ""
             }
