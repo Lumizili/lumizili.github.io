@@ -10,7 +10,7 @@
       </div>
     </div>
 
-    <nav class="category-nav" aria-label="分类导航">
+    <nav class="category-nav" aria-label="Category Navigation">
       <h2 class="nav-title" v-show="!collapsed">CATEGORIES</h2>
       <ul class="category-list">
         <template v-for="category in categories" :key="category.id">
