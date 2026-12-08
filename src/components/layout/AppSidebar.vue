@@ -23,9 +23,9 @@
             :title="collapsed ? category.name : undefined"
             @click="handleCategoryClick(category.id)"
           >
-            <div class="category-icon-wrapper">
-              <span class="category-icon">{{ category.icon }}</span>
-              <div v-if="collapsed" class="tooltip">{{ category.name }}</div>
+            <div v-if="collapsed" class="category-icon-wrapper">
+              <span class="category-icon">{{ category.name?.slice(0, 1) }}</span>
+              <div class="tooltip">{{ category.name }}</div>
             </div>
             <span class="category-name" v-show="!collapsed">{{ category.name }}</span>
             <span
@@ -48,7 +48,6 @@
               :class="{ active: activeCategoryId === subCategory.id }"
               @click.stop="handleSubCategoryClick(subCategory.id)"
             >
-              <span class="subcategory-icon">{{ subCategory.icon }}</span>
               <span class="subcategory-name">{{ subCategory.name }}</span>
             </li>
           </template>
@@ -94,7 +93,7 @@ const props = defineProps({
   },
   title: {
     type: String,
-    default: '梅零落的导航'
+    default: 'Lumizili'
   }
 })
 
@@ -264,7 +263,7 @@ const handleSubCategoryClick = (subCategoryId) => {
 
 .category-item {
   gap: 11px;
-  padding: 8px 10px;
+  padding: 8px 14px;
 }
 
 .sidebar.collapsed .category-list {
@@ -298,8 +297,7 @@ const handleSubCategoryClick = (subCategoryId) => {
   box-shadow: 0 16px 28px rgba(37, 99, 235, 0.24);
 }
 
-.category-icon-wrapper,
-.subcategory-icon {
+.category-icon-wrapper {
   display: grid;
   place-items: center;
   flex-shrink: 0;
@@ -307,9 +305,9 @@ const handleSubCategoryClick = (subCategoryId) => {
   height: 28px;
 }
 
-.category-icon,
-.subcategory-icon {
-  font-size: 18px;
+.category-icon {
+  font-size: 16px;
+  font-weight: 800;
   line-height: 1;
 }
 
@@ -364,8 +362,8 @@ const handleSubCategoryClick = (subCategoryId) => {
 .subcategory-item {
   gap: 10px;
   min-height: 38px;
-  margin-left: 24px;
-  padding: 7px 10px;
+  margin-left: 16px;
+  padding: 7px 14px;
   color: rgba(226, 232, 240, 0.68);
   border-radius: 12px;
 }
