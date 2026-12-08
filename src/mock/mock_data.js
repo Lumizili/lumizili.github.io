@@ -3,8 +3,8 @@ export const mockData = {
   "categories": [
     {
       "id": "product-manuals",
-      "name": "product-manuals",
-      "icon": "📖",
+      "name": "Product Manuals",
+      "icon": " ",
       "order": 0,
       "categories": [
         {
