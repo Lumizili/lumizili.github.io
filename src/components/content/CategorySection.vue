@@ -5,7 +5,7 @@
         <span class="category-icon">{{ category.icon }}</span>
         <span class="category-name">{{ category.name }}</span>
       </h2>
-      <span v-if="siteCount" class="category-count">{{ siteCount }} 个入口</span>
+      <span v-if="siteCount" class="category-count">{{ siteCount }} Items</span>
     </div>
 
     <div v-if="hasSubCategories" class="subcategories-container">

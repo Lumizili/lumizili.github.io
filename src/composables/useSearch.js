@@ -12,7 +12,7 @@ export function useSearch() {
     google: {
       url: 'https://www.google.com/search?q=',
       icon: googleLogo,
-      placeholder: 'Google 搜索'
+      placeholder: 'Google Search'
     },
     baidu: {
       url: 'https://www.baidu.com/s?wd=',

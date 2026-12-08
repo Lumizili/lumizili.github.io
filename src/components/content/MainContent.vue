@@ -17,8 +17,8 @@
           <h1>{{ title }}</h1>
         </div>
         <div class="overview-stats" aria-label="导航统计">
-          <span>{{ categories.length }} 分类</span>
-          <span>{{ totalSites }} 站点</span>
+          <span>{{ categories.length }} Manuals</span>
+          <span>{{ totalSites }} Category</span>
         </div>
       </section>
 

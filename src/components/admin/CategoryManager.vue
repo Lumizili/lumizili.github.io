@@ -26,7 +26,7 @@
             </span>
             <div class="category-details">
               <h3 @click="editCategory(category)">{{ category.name }}</h3>
-              <p>{{ category.sites?.length || 0 }} 个站点</p>
+              <p>{{ category.sites?.length || 0 }} Manuals</p>
             </div>
           </div>
           <div class="category-actions">

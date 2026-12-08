@@ -3,8 +3,8 @@
     <button
       class="collapse-btn"
       @click="$emit('toggle-sidebar')"
-      :title="sidebarCollapsed ? '展开侧边栏' : '收起侧边栏'"
-      :aria-label="sidebarCollapsed ? '展开侧边栏' : '收起侧边栏'"
+      :title="sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'"
+      :aria-label="sidebarCollapsed ? 'Expand sidebar' : 'Collapse sidebar'"
     >
       <svg v-if="!sidebarCollapsed" width="22" height="22" viewBox="0 0 24 24" fill="none">
         <path d="M4 6.5h16M4 12h11M4 17.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
