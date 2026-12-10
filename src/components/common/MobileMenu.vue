@@ -1,9 +1,9 @@
 <template>
-  <div class="mobile-menu" :class="{ active: show }" role="dialog" aria-label="分类导航">
+  <div class="mobile-menu" :class="{ active: show }" role="dialog" aria-label="Categories">
     <div class="mobile-menu-header">
       <div>
         <p>Menu</p>
-        <h3>分类导航</h3>
+        <h3>Categories</h3>
       </div>
       <button class="close-btn" @click="$emit('close')" aria-label="关闭菜单">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
